@@ -1,12 +1,12 @@
 {
   "stable": {
-    "version": "2026.1117.0",
-    "tag": "2026.1117.0-lazer",
-    "hash-linux-x64": "sha256-TrvLW1gcA28WeFUAr1yNE60ebZMZb9Nr6PJFwqDqHS0="
+    "version": "2026.1215.0",
+    "tag": "2026.1215.0-lazer",
+    "hash-linux-x64": "sha256-I3i85Hi2kJf+fJ/dDJZRpQlFUo9x/kn1ePMfWfnmp40="
   },
   "tachyon": {
-    "version": "2026.1211.1",
-    "tag": "2026.1211.1-tachyon",
-    "hash-linux-x64": "sha256-AME9rmnjjZidCUU1+AKjrAXl/7uixSxlJ2ZBZFwo4+w="
+    "version": "2026.1215.1",
+    "tag": "2026.1215.1-tachyon",
+    "hash-linux-x64": "sha256-bLjkmNEbCf8JHZ2irNy2Cdl/hl99gCKXWiyHuTKbUKw="
   }
 }
