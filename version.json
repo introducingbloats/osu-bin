@@ -5,8 +5,8 @@
     "hash-linux-x64": "sha256-I3i85Hi2kJf+fJ/dDJZRpQlFUo9x/kn1ePMfWfnmp40="
   },
   "tachyon": {
-    "version": "2026.1219.1",
-    "tag": "2026.1219.1-tachyon",
-    "hash-linux-x64": "sha256-AcZ7BizE6IAhHAy3mCkCQLSxDRtAy/XfBGQhiWlO/fk="
+    "version": "2026.1222.0",
+    "tag": "2026.1222.0-tachyon",
+    "hash-linux-x64": "sha256-kX3/vKZzLTykx7TI20HCi7Mkh55/Y3+aOjnSdDzGkfU="
   }
 }
