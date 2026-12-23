@@ -1,8 +1,8 @@
 {
   "stable": {
-    "version": "2026.1215.0",
-    "tag": "2026.1215.0-lazer",
-    "hash-linux-x64": "sha256-I3i85Hi2kJf+fJ/dDJZRpQlFUo9x/kn1ePMfWfnmp40="
+    "version": "2026.1223.1",
+    "tag": "2026.1223.1-lazer",
+    "hash-linux-x64": "sha256-uDmFdTLuzgD3TICGO4f8knu4GDEsbgyJ2XXeD4PomT0="
   },
   "tachyon": {
     "version": "2026.1223.0",
